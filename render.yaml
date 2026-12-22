@@ -1,0 +1,33 @@
+# Lets "Deploy to Render" set up Charm in a few clicks. Your businesses and
+# conversations are kept on a disk, which needs one of Render's paid plans.
+services:
+  - type: web
+    name: charm
+    runtime: node
+    plan: starter
+    buildCommand: echo "Nothing to build"
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    disk:
+      name: charm-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: CHARM_PASSWORD
+        generateValue: true
+      - key: CHARM_SECRET
+        generateValue: true
+      - key: CHARM_VERIFY_TOKEN
+        generateValue: true
+      - key: CHARM_DATA_DIR
+        value: /var/data
+      - key: CHARM_TRUST_PROXY
+        value: "1"
+      - key: CHARM_PUBLIC_URL
+        sync: false
+      - key: META_APP_SECRET
+        sync: false
+      - key: INSTAGRAM_APP_SECRET
+        sync: false

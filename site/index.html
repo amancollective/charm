@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charm: an appointment setter for Instagram and WhatsApp</title>
+  <meta name="description" content="Charm answers new Instagram and WhatsApp messages in seconds with your own script, asks your qualifying questions, books the call into your free times, and hands anything tricky to a person. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#FFF4F8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Charm" width="150" height="51">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/charm#install-it">Install</a><a href="https://github.com/amancollective/charm">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Every DM answered in a minute, <em>and booked while they're still interested.</em></h1>
+      <p>Most leads who message on Instagram or WhatsApp never hear back fast enough. Charm answers them in seconds with your own words, asks your two or three qualifying questions, offers two real times from your calendar, and books the call. Anything it shouldn't answer goes straight to you.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/charm#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Charm's dashboard: a WhatsApp conversation where a lead answers two questions and books Thursday at 2:30 PM with Coach Maya, next to a list of conversations, three of which need a person.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Answers in seconds</b>Every new message on WhatsApp or Instagram gets your greeting and your first question straight away, day or night.</li>
+        <li><b>Asks, then books</b>Your questions, in your words. Leads who fit get two times that are really free, and the call goes in your calendar.</li>
+        <li><b>Hands over to you</b>Prices, refunds, anything it doesn't follow: it tells the lead you'll reply, and shows you the conversation first.</li>
+        <li><b>Honest by default</b>Asked if it's a bot, it says it's automated. "Stop" stops it. It never writes a reply you didn't write first.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Charm</b> on your own server, with Docker or on Render.</li>
+        <li><b>Connect Meta.</b> Make an app at developers.facebook.com, add WhatsApp or Instagram, and paste its id and token into Charm.</li>
+        <li><b>Write the script.</b> A greeting, two or three questions, the offer, and your hours. Charm does the rest, and you see every conversation.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v charm-data:/data \
+  -e CHARM_PASSWORD='choose-a-long-password' \
+  -e META_APP_SECRET='from your Meta app' \
+  -e CHARM_VERIFY_TOKEN='any long random words' \
+  charm</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Charm is made by Aman Dudeja. To get it set up for your business or your clients, or a script written for you, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Charm is open source under the GNU AGPL, version 3. The demo's businesses and people are made up. Instagram and WhatsApp are trademarks of Meta; Charm isn't made by Meta or connected with it.</footer>
+</body>
+</html>

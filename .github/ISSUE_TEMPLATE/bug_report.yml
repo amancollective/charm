@@ -1,0 +1,35 @@
+name: Something's broken
+description: Charm isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - WhatsApp
+        - Instagram
+        - The script
+        - Booking and calendars
+        - The dashboard
+        - Agencies and client views
+        - Running the server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Paste the conversation from the dashboard (you can change names), and say which channel. Never paste an access token or app secret. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on a VPS, WhatsApp Cloud API
