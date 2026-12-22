@@ -5,7 +5,7 @@
 // Both only allow free-form replies within 24 hours of the lead's last message, which
 // is all Charm sends.
 
-export const GRAPH_VERSION = 'v21.0';
+export const GRAPH_VERSION = 'v25.0';
 
 const hex = (buf) => Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, '0')).join('');
 /** Checks Meta's X-Hub-Signature-256 header: sha256= and the HMAC of the raw body with your app secret. */

@@ -108,7 +108,7 @@ When you reply yourself from the dashboard, Charm steps back from that conversat
 | `INSTAGRAM_APP_SECRET` | Optional. The Instagram product's own app secret, if it has one. |
 | `CHARM_VERIFY_TOKEN` | Any long random words. You give the same words to Meta when you set up the webhook. |
 | `CHARM_SECRET` | Optional. Encrypts tokens and signs sign-ins. Set a long random value; without it Charm makes one and keeps it in the data folder. |
-| `META_GRAPH_VERSION` | Optional. The Graph API version to use, such as `v21.0`. |
+| `META_GRAPH_VERSION` | Optional. The Graph API version to use, such as `v25.0`. |
 | `CHARM_DATA_DIR` | Where your businesses and conversations are kept. Default `./data`. |
 | `CHARM_TRUST_PROXY` | Set to `1` behind a proxy such as Render's. |
 | `PORT`, `HOST` | Where to listen. Default `127.0.0.1:8080`; use `HOST=0.0.0.0` on a server. |

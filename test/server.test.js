@@ -24,7 +24,7 @@ test('a WhatsApp lead is answered, qualified and booked, with buttons', async ()
     assert.equal(JSON.stringify(s.w.data).includes('good-token'), false, 'tokens never go back to the browser');
     const lead = '447700900111';
     assert.equal(await t.post(wa(lead, { text: 'Hi! Saw your reel about the 6-week program. How does it work?' })), 200);
-    assert.equal(t.last().path, '/v21.0/109876543210/messages');
+    assert.equal(t.last().path, '/v25.0/109876543210/messages');
     assert.equal(t.last().body.to, lead);
     assert.match(t.last().body.text.body, /^Thanks for reaching out! So I point you the right way/);
     await t.post(wa(lead, { text: "Get fit before my sister's wedding in March" }));

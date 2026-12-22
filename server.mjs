@@ -10,7 +10,7 @@
 //   CHARM_VERIFY_TOKEN      the verify token you type in Meta's webhook settings
 //   META_APP_SECRET         your Meta app's secret, to check that webhooks came from Meta
 //   INSTAGRAM_APP_SECRET    your Instagram app secret, if Instagram webhooks are signed with it
-//   META_GRAPH_VERSION      the Graph API version to call (default v21.0)
+//   META_GRAPH_VERSION      the Graph API version to call (default v25.0)
 //   CHARM_PUBLIC_URL        the https address of this server, for the webhook and calendar links
 //   CHARM_DATA_DIR          where everything is kept (default ./data)
 //   CHARM_TRUST_PROXY       set to 1 behind a proxy such as Render's
